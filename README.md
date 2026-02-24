@@ -1,4 +1,4 @@
-# Fundamental Booster – Interactive Personal Data Collector
+# Fundamental Booster – Interactive Personal Data Collector (Python Project)
 
 ## Project Overview
 
