@@ -1,69 +1,66 @@
-# Fundamental Booster – Interactive Personal Data Collector (Python Project)
+# Fundamental Booster – Interactive Data Handling System (Python)
 
 ## Project Overview
 
-Fundamental Booster is a console-based Python application developed to demonstrate core programming fundamentals. The project focuses on user interaction, data handling, data type conversion, and basic computational logic.
+Fundamental Booster is a console-based Python application designed to demonstrate structured user input handling, data type management, and basic computational logic.
 
-It is designed as a foundational practice project to strengthen understanding of essential Python concepts.
-
----
-
-## Purpose
-
-The primary goal of this project is to apply and reinforce:
-
-* User input handling
-* Data type conversion and validation
-* Variable management
-* Arithmetic operations
-* Use of built-in functions
-* Understanding memory references
-
-This project showcases practical implementation of beginner-level Python programming concepts in a structured and interactive manner.
+The system collects user data, processes type conversions, performs calculations, and displays structured outputs — reinforcing foundational programming architecture within an interactive environment.
 
 ---
 
-## Key Functionalities
+## Objective
 
-* Collects personal information from the user
-* Converts input into appropriate data types
-* Calculates approximate birth year based on age
-* Displays variable values along with their data types
-* Demonstrates how memory addresses are assigned to variables
+This project focuses on applying core programming principles including:
 
----
-
-## Technical Concepts Applied
-
-* String, Integer, and Float data types
-* Type casting
-* Built-in functions such as type() and id()
-* Arithmetic operations
+* User input processing
+* Data type conversion
+* Variable handling and memory referencing
+* Arithmetic computation
 * Structured console output
 
 ---
 
-## Project Significance
+## Core Functionalities
 
-This project demonstrates a strong understanding of programming fundamentals and logical thinking. It serves as a solid foundation for building more advanced Python applications.
-
-It is suitable for academic learning, beginner practice, and foundational portfolio presentation.
+* Collects structured personal data from the user
+* Converts inputs into appropriate data types
+* Calculates approximate birth year from age
+* Displays variable values with corresponding data types
+* Demonstrates memory reference tracking using `id()`
 
 ---
 
-## Future Scope
+## Technical Implementation
 
-The project can be enhanced by:
+* String, Integer, and Float data types
+* Type casting and conversion
+* Built-in functions (`type()`, `id()`)
+* Arithmetic operations
+* Console-based interaction design
 
-* Adding input validation and error handling
-* Implementing dynamic year calculation
-* Converting the script into a modular structure using functions
-* Expanding into a GUI-based or web-based application
+---
+
+## Key Highlights
+
+* Demonstrates strong command over core Python syntax
+* Applies logical data processing
+* Reinforces understanding of memory references
+* Structured and readable console architecture
+
+---
+
+## Potential Enhancements
+
+* Add structured input validation
+* Implement real-time year calculation
+* Refactor into modular function-based design
+* Extend into GUI or web interface
 
 ---
 
 ## Author
 
-Developed as part of continuous learning and skill enhancement in Python programming fundamentals.
+Rajvi Trivedi
+Data Analyst | Business Analyst
 
 ---
